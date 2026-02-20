@@ -5751,7 +5751,7 @@
 			)
 		)
 	)
-	(global_label "~{SASI_ROM_ENABLE}"
+	(global_label "~{ROM_ENABLE}"
 		(shape output)
 		(at 52.07 27.94 0)
 		(fields_autoplaced yes)
@@ -5763,7 +5763,7 @@
 		)
 		(uuid "990c3f63-22db-4a5a-947e-0b376d5f1732")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.1699 27.94 0)
+			(at 67.0899 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6103,7 +6103,7 @@
 			)
 		)
 	)
-	(global_label "~{SASI_ROM_ENABLE}"
+	(global_label "~{ROM_ENABLE}"
 		(shape output)
 		(at 68.58 85.09 0)
 		(fields_autoplaced yes)
@@ -6115,7 +6115,7 @@
 		)
 		(uuid "f4a981a3-ebe6-42d4-a893-06c6940cba40")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.6799 85.09 0)
+			(at 83.5999 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)

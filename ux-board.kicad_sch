@@ -4258,6 +4258,10 @@
 		(uuid "300f5669-c367-4e39-9045-191c28a7b721")
 	)
 	(no_connect
+		(at 248.92 63.5)
+		(uuid "44a1246a-5e77-47fe-82a7-8f8c18262dd6")
+	)
+	(no_connect
 		(at 132.08 118.11)
 		(uuid "4d459171-2619-453b-98fc-ca1c94585e1e")
 	)
@@ -4266,24 +4270,52 @@
 		(uuid "51e53f16-3776-43d7-95e1-a2c408e668ac")
 	)
 	(no_connect
+		(at 236.22 66.04)
+		(uuid "56263b98-664f-40d2-8159-6d59f3d07237")
+	)
+	(no_connect
 		(at 45.72 125.73)
 		(uuid "64a9b6c0-a0b7-4758-87dc-15992b8b55e3")
+	)
+	(no_connect
+		(at 248.92 60.96)
+		(uuid "6ced287b-c5b5-4afd-b1a5-d3a4ae69d7cb")
 	)
 	(no_connect
 		(at 66.04 74.93)
 		(uuid "7c9b6711-f802-4c70-b840-41a67d09c17c")
 	)
 	(no_connect
+		(at 248.92 66.04)
+		(uuid "880806aa-be70-4d92-ba5f-0e8c77165113")
+	)
+	(no_connect
+		(at 236.22 63.5)
+		(uuid "9352aee6-dfa1-4854-99ae-723953b3e9ca")
+	)
+	(no_connect
 		(at 66.04 72.39)
 		(uuid "93b8dafe-120e-4cf8-8aa7-3fe323dde3c7")
+	)
+	(no_connect
+		(at 129.54 88.9)
+		(uuid "9683bc5d-877c-47a8-9ce9-2f27a8a1336b")
 	)
 	(no_connect
 		(at 49.53 38.1)
 		(uuid "9fcb702e-70a4-473e-a629-96c162038793")
 	)
 	(no_connect
+		(at 236.22 60.96)
+		(uuid "a1fee30f-e1bd-4844-8822-75e598899074")
+	)
+	(no_connect
 		(at 101.6 171.45)
 		(uuid "aa053dce-f056-4a30-8d01-03ee9bc4f634")
+	)
+	(no_connect
+		(at 236.22 58.42)
+		(uuid "afb9fe79-97a9-4e7b-816f-2e6db60a8042")
 	)
 	(no_connect
 		(at 129.54 86.36)
@@ -4304,6 +4336,10 @@
 	(no_connect
 		(at 48.26 179.07)
 		(uuid "c68f8b7c-9113-4950-b189-6a3da27619ed")
+	)
+	(no_connect
+		(at 248.92 58.42)
+		(uuid "cb7918be-3950-4cf6-bc32-82baa6c9d692")
 	)
 	(no_connect
 		(at 116.84 88.9)
@@ -4670,16 +4706,6 @@
 			(type default)
 		)
 		(uuid "8e20c6fd-ecb4-4e89-b5f1-d78770371cf3")
-	)
-	(wire
-		(pts
-			(xy 132.08 88.9) (xy 129.54 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90487e0d-1a41-45a4-9f5b-79d60cb4de91")
 	)
 	(wire
 		(pts
@@ -7530,7 +7556,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 115.2652 163.83 0)
 			(effects
 				(font
@@ -7633,6 +7659,92 @@
 			(project ""
 				(path "/30917cd8-2743-426e-b0df-5f93beedb205"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x04_Counter_Clockwise")
+		(at 241.3 60.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "87b242de-4259-4305-9455-4f095823c67c")
+		(property "Reference" "J10"
+			(at 242.57 68.834 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x04_Top_Bottom"
+			(at 242.57 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical_SMD"
+			(at 241.3 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 241.3 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x04, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 241.3 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "44ebe9f0-12ae-4283-9bd3-cbdea3d2a70c")
+		)
+		(pin "3"
+			(uuid "c5317853-3d88-42c9-b1f9-1121afade64d")
+		)
+		(pin "4"
+			(uuid "e5bb528b-40d2-4cce-8706-a175355c629a")
+		)
+		(pin "5"
+			(uuid "49710a0d-b289-4b98-a007-48613edecb48")
+		)
+		(pin "1"
+			(uuid "a21e47fc-e4fa-4a1f-944e-68d26746a2de")
+		)
+		(pin "2"
+			(uuid "bc3f84c7-30ff-4785-9247-446f869fb0eb")
+		)
+		(pin "8"
+			(uuid "c55505b2-54d7-4d5b-9dc0-0212b464e60c")
+		)
+		(pin "7"
+			(uuid "6004b784-a2a3-44fd-a216-630d60632884")
+		)
+		(instances
+			(project "ux-board"
+				(path "/30917cd8-2743-426e-b0df-5f93beedb205"
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -7959,72 +8071,6 @@
 			(project "int-board"
 				(path "/30917cd8-2743-426e-b0df-5f93beedb205"
 					(reference "SW5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 132.08 88.9 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "94ab9c80-fbda-434c-8955-1b59dc8964da")
-		(property "Reference" "#PWR07"
-			(at 132.08 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 135.89 91.694 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 132.08 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "50c91b4d-cbbc-4825-af47-8023186612f9")
-		)
-		(instances
-			(project ""
-				(path "/30917cd8-2743-426e-b0df-5f93beedb205"
-					(reference "#PWR07")
 					(unit 1)
 				)
 			)

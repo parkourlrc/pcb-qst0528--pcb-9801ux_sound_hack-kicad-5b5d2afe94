@@ -5117,7 +5117,7 @@
 		)
 		(uuid "c5050525-4394-4e1a-917b-e7304410df80")
 	)
-	(global_label "SNDIO_ENABLE"
+	(global_label "A_{8}A_{9}"
 		(shape input)
 		(at 68.58 82.55 0)
 		(fields_autoplaced yes)
@@ -5129,7 +5129,7 @@
 		)
 		(uuid "05901d0a-2c78-4e8b-8dad-127c3589277a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.2933 82.55 0)
+			(at 75.7284 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5997,7 +5997,7 @@
 			)
 		)
 	)
-	(global_label "SNDIO_ENABLE"
+	(global_label "A_{8}A_{9}"
 		(shape output)
 		(at 101.6 176.53 0)
 		(fields_autoplaced yes)
@@ -6009,7 +6009,7 @@
 		)
 		(uuid "cac0d9d1-ae10-4760-ba74-91681c45aef0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.3133 176.53 0)
+			(at 108.7484 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
